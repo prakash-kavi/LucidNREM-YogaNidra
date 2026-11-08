@@ -1,0 +1,62 @@
+analysis,nights,deviants,power
+wake calibration,0,400,0.7091
+wake calibration,1,500,0.791
+wake calibration,2,600,0.8518
+wake calibration,3,700,0.8961
+wake calibration,4,800,0.9279
+wake calibration,5,900,0.9504
+wake calibration,6,1000,0.9661
+wake calibration,7,1100,0.9771
+wake calibration,8,1200,0.9845
+wake calibration,9,1300,0.9897
+wake calibration,10,1400,0.9931
+wake calibration,11,1500,0.9954
+wake calibration,12,1600,0.997
+wake calibration,13,1700,0.998
+wake calibration,14,1800,0.9987
+wake calibration,15,1900,0.9992
+wake calibration,16,2000,0.9995
+wake calibration,17,2100,0.9996
+wake calibration,18,2200,0.9998
+wake calibration,19,2300,0.9999
+wake calibration,20,2400,0.9999
+"stable N2, N2 noise",1,200,0.2347
+"stable N2, N2 noise",2,400,0.3662
+"stable N2, N2 noise",3,600,0.4804
+"stable N2, N2 noise",4,800,0.5783
+"stable N2, N2 noise",5,1000,0.661
+"stable N2, N2 noise",6,1200,0.7296
+"stable N2, N2 noise",7,1400,0.786
+"stable N2, N2 noise",8,1600,0.8317
+"stable N2, N2 noise",9,1800,0.8684
+"stable N2, N2 noise",10,2000,0.8977
+"stable N2, N2 noise",11,2200,0.9208
+"stable N2, N2 noise",12,2400,0.939
+"stable N2, N2 noise",13,2600,0.9532
+"stable N2, N2 noise",14,2800,0.9642
+"stable N2, N2 noise",15,3000,0.9728
+"stable N2, N2 noise",16,3200,0.9793
+"stable N2, N2 noise",17,3400,0.9844
+"stable N2, N2 noise",18,3600,0.9882
+"stable N2, N2 noise",19,3800,0.9911
+"stable N2, N2 noise",20,4000,0.9933
+"stable N2, N3 noise",1,200,0.151
+"stable N2, N3 noise",2,400,0.2182
+"stable N2, N3 noise",3,600,0.2797
+"stable N2, N3 noise",4,800,0.3374
+"stable N2, N3 noise",5,1000,0.3917
+"stable N2, N3 noise",6,1200,0.4427
+"stable N2, N3 noise",7,1400,0.4905
+"stable N2, N3 noise",8,1600,0.5351
+"stable N2, N3 noise",9,1800,0.5766
+"stable N2, N3 noise",10,2000,0.6151
+"stable N2, N3 noise",11,2200,0.6507
+"stable N2, N3 noise",12,2400,0.6835
+"stable N2, N3 noise",13,2600,0.7137
+"stable N2, N3 noise",14,2800,0.7413
+"stable N2, N3 noise",15,3000,0.7667
+"stable N2, N3 noise",16,3200,0.7898
+"stable N2, N3 noise",17,3400,0.8109
+"stable N2, N3 noise",18,3600,0.8301
+"stable N2, N3 noise",19,3800,0.8475
+"stable N2, N3 noise",20,4000,0.8632

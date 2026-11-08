@@ -1,0 +1,19 @@
+# participant data
+data/
+derivatives/
+*.edf
+*.acq
+*.hyp
+*.dat
+
+# outputs computed from participant data
+results/session_summary.csv
+results/pilot_noise.csv
+
+# figure output
+frontiers/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv*/
